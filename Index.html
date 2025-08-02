@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Knowledge Quiz</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <header class="quiz-header">
+            <h1>Tech Knowledge Challenge</h1>
+            <div class="progress-indicator">
+                <span id="current-question">1</span> of <span id="total-questions">5</span>
+            </div>
+        </header>
+
+        <main class="quiz-content">
+            <!-- Welcome Screen -->
+            <div id="welcome-screen" class="screen active">
+                <div class="welcome-content">
+                    <h2>Ready to Test Your Knowledge?</h2>
+                    <p>This quiz contains 5 multiple-choice questions about technology and programming. Take your time and choose the best answer for each question.</p>
+                    <button id="start-quiz-btn" class="primary-button">Start Quiz</button>
+                </div>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="screen">
+                <div class="question-container">
+                    <h2 id="question-text" class="question-title"></h2>
+                    <div id="answer-options" class="answer-grid">
+                        <!-- Options will be populated by JavaScript -->
+                    </div>
+                    <div class="validation-message" id="validation-msg">
+                        Please select an answer before proceeding!.
+                    </div>
+                </div>
+                
+                <div class="quiz-controls">
+                    <button id="next-question-btn" class="primary-button" disabled>Next Question</button>
+                </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div id="results-screen" class="screen">
+                <div class="results-content">
+                    <h2>Quiz Complete!</h2>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="final-score">0</span>
+                            <span class="score-total">/ 5</span>
+                        </div>
+                    </div>
+                    <div id="performance-message" class="performance-text"></div>
+                    <div class="results-breakdown">
+                        <h3>Your Answers:</h3>
+                        <div id="answer-review"></div>
+                    </div>
+                    <button id="restart-quiz-btn" class="secondary-button">Take Quiz Again</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="Quiz-data.js"></script>
+    <script src="App.js"></script>
+</body>
+</html>
